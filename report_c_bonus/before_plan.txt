@@ -1,0 +1,4 @@
+PASTE THE BEFORE PLAN HERE.
+Run the ORIGINAL query from the assignment, prefixed with
+EXPLAIN (ANALYZE, BUFFERS), on your own ex603_data database, before
+creating any index from indexes.sql. Copy the full output.

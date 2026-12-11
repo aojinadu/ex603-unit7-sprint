@@ -1,0 +1,3 @@
+PASTE THE AFTER PLAN HERE.
+Run the EXPLAIN (ANALYZE, BUFFERS) statement in fix.sql, after applying
+the fix, on your own database. Copy the full output.
